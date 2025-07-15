@@ -1,6 +1,6 @@
 import pygame, sys
-from settings import *
-from level import Level
+from code.settings import *
+from code.level import Level
 
 class Game:
 	def __init__(self):

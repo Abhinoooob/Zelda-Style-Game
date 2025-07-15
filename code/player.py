@@ -1,7 +1,7 @@
 import pygame 
-from settings import *
-from support import import_folder
-from entity import Entity
+from .settings import *
+from .support import import_folder
+from .entity import Entity
 
 class Player(Entity):
 	def __init__(self,pos,groups,obstacle_sprites,create_attack,destroy_attack,create_magic):
@@ -42,7 +42,7 @@ class Player(Entity):
 		self.upgrade_cost = {'health': 100, 'energy': 100, 'attack': 100, 'magic' : 100, 'speed': 100}
 		self.health = self.stats['health'] * 0.5
 		self.energy = self.stats['energy'] * 0.8
-		self.exp = 5000
+		self.exp = 0000  # starting exp need to change to 0
 		self.speed = self.stats['speed']
 
 		# damage timer
